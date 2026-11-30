@@ -14,7 +14,7 @@ services:
       retries: 10
 
   mongo:
-    image: mongo:8@sha256:0f64db83d5926400d1cbcbaf35fbf2b0dfa6a4eaa71e04a26481a38cd803b27b
+    image: mongo:9@sha256:b0c835c26e5997413e985000f1013c275377cd9607761c1784d486f6dd620b7f
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:-taskscheduler}
       MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD:?copy .env.example to .env and set it}
